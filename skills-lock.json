@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "baoyu-translate": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "skillPath": "skills/baoyu-translate/SKILL.md",
+      "computedHash": "5ee9b697cc5949eb6eaf6cce3a3c801091bd66d881d2d09e1d2d0167ed1cf49a"
+    },
+    "baoyu-url-to-markdown": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "skillPath": "skills/baoyu-url-to-markdown/SKILL.md",
+      "computedHash": "3e3fb2f348d64c01a34761be9a18d9ef47a72c15ba30a93a91975942ec5d0c79"
+    }
+  }
+}
